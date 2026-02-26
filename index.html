@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota SUV Showcase | Antigravity Edition</title>
+    <meta name="description"
+        content="Explore the future of Toyota SUVs with the Antigravity Edition. Featuring RAV4, Highlander, and Land Cruiser.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="5" />
+                <ellipse cx="50" cy="50" rx="35" ry="20" fill="none" stroke="currentColor" stroke-width="5" />
+                <ellipse cx="50" cy="50" rx="20" ry="35" fill="none" stroke="currentColor" stroke-width="5" />
+            </svg>
+            <span>TOYOTA <small>ANTIGRAVITY</small></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#models">Models</a></li>
+            <li><a href="#performance">Performance</a></li>
+            <li><a href="#technology">Tech</a></li>
+            <li><a href="#compare">Compare</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle"
+                style="background:none; border:none; color:inherit; cursor:pointer; margin-right:20px;">🌓</button>
+            <button class="nav-cta">Book Test Drive</button>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <div class="menu-btn" style="display:none;">
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content" data-aos="fade-right">
+                <h1 class="glow-text">Defying <br><span class="accent">Gravity</span></h1>
+                <p>Experience the next generation of Toyota SUV performance. Engineered for those who lead the way.</p>
+                <div class="hero-btns">
+                    <button class="nav-cta">Explore Range</button>
+                    <button
+                        style="background:transparent; border:1px solid var(--toyota-red); color:white; padding:10px 25px; margin-left:15px; border-radius:4px; font-weight:600; cursor:pointer;">Watch
+                        Film</button>
+                </div>
+                <div class="model-selector">
+                    <div class="selector-dot active" data-model="rav4" title="RAV4"></div>
+                    <div class="selector-dot" data-model="highlander" title="Highlander"></div>
+                    <div class="selector-dot" data-model="land_cruiser" title="Land Cruiser"></div>
+                    <div class="selector-dot" data-model="corolla_cross" title="Corolla Cross"></div>
+                </div>
+            </div>
+            <div class="hero-image-container floating">
+                <img src="rav4.png" alt="Toyota RAV4 Antigravity Edition" id="hero-img">
+            </div>
+        </section>
+
+        <!-- Featured Models -->
+        <section id="models">
+            <div class="section-title" data-aos="fade-up">
+                <h2>The <span class="accent">SUV</span> Lineup</h2>
+                <p>Meticulously crafted for every adventure.</p>
+            </div>
+            <div class="models-grid">
+                <!-- Card 1 -->
+                <div class="model-card tilt-element">
+                    <img src="rav4.png" alt="RAV4">
+                    <div class="model-info">
+                        <h3>Toyota RAV4</h3>
+                        <p>The compact SUV that's big on capability.</p>
+                        <div class="model-price">Starting at $28,675</div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="model-card tilt-element">
+                    <img src="highlander.png" alt="Highlander">
+                    <div class="model-info">
+                        <h3>Toyota Highlander</h3>
+                        <p>Comfort and space for the whole family.</p>
+                        <div class="model-price">Starting at $39,120</div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="model-card tilt-element">
+                    <img src="land_cruiser.png" alt="Land Cruiser">
+                    <div class="model-info">
+                        <h3>Land Cruiser</h3>
+                        <p>The legend returns with uncompromised power.</p>
+                        <div class="model-price">Starting at $55,950</div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="model-card tilt-element">
+                    <img src="rav4.png" alt="Corolla Cross" style="filter: hue-rotate(150deg);">
+                    <div class="model-info">
+                        <h3>Corolla Cross</h3>
+                        <p>Modern versatility for the urban explorer.</p>
+                        <div class="model-price">Starting at $23,610</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology & Safety -->
+        <section id="technology">
+            <div class="section-title">
+                <h2>Precision <span class="accent">Technology</span></h2>
+            </div>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🛡️</div>
+                    <h3>Safety Sense 3.0</h3>
+                    <p>Advanced suite of active safety features designed to help protect you and your passengers.</p>
+                </div>
+                <div class="model-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🌐</div>
+                    <h3>Connected Services</h3>
+                    <p>Stay connected with remote starts, vehicle health reports, and Wi-Fi hotspot capability.</p>
+                </div>
+                <div class="model-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">📱</div>
+                    <h3>Multimedia System</h3>
+                    <p>Intuitive interface with Apple CarPlay® and Android Auto™ compatibility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hybrid & Electric -->
+        <section id="hybrid" class="hybrid-section">
+            <div class="section-title">
+                <h2>Beyond <span class="beyond-zero">Zero</span></h2>
+                <p>Leading the charge into a sustainable future.</p>
+            </div>
+            <div class="hybrid-container">
+                <div class="hybrid-image">
+                    <img src="rav4.png" alt="RAV4 Hybrid" class="floating">
+                </div>
+                <div class="hybrid-content">
+                    <h3>The Hybrid Advantage</h3>
+                    <ul class="hybrid-list">
+                        <li>
+                            <span class="check">✓</span> Instant Torque & Smooth Acceleration
+                        </li>
+                        <li>
+                            <span class="check">✓</span> Exceptional Fuel Efficiency
+                        </li>
+                        <li>
+                            <span class="check">✓</span> No Plug-in Required for Standard Hybrids
+                        </li>
+                    </ul>
+                    <button class="nav-cta" style="margin-top: 30px; background: #00ff7f; color: #000;">Discover Hybrid
+                        Range</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Performance Stats -->
+        <section id="performance">
+            <div class="section-title">
+                <h2>Raw <span class="accent">Capability</span></h2>
+            </div>
+            <div class="performance-grid">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="380">0</span>
+                    <span class="stat-label">Horsepower</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="45">0</span>
+                    <span class="stat-label">MPG Combined</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5000">0</span>
+                    <span class="stat-label">Towing Capacity (lbs)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Comparison -->
+        <section id="compare">
+            <div class="section-title">
+                <h2>Compare <span class="accent">Models</span></h2>
+            </div>
+            <div class="comparison-container glass-bg">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>RAV4</th>
+                            <th>Highlander</th>
+                            <th>Land Cruiser</th>
+                            <th>Corolla Cross</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="compare-row" data-feature="drivetrain">
+                            <td>Drivetrain</td>
+                            <td>AWD / FWD</td>
+                            <td>AWD / FWD</td>
+                            <td>Full-Time 4WD</td>
+                            <td>AWD / FWD</td>
+                        </tr>
+                        <tr class="compare-row" data-feature="screen">
+                            <td>Infotainment</td>
+                            <td>8-inch</td>
+                            <td>12.3-inch</td>
+                            <td>12.3-inch</td>
+                            <td>8-inch</td>
+                        </tr>
+                        <tr class="compare-row" data-feature="safety">
+                            <td>Safety Sense</td>
+                            <td>TSS 2.5</td>
+                            <td>TSS 3.0</td>
+                            <td>TSS 3.0</td>
+                            <td>TSS 3.0</td>
+                        </tr>
+                        <tr class="compare-row" data-feature="mpg">
+                            <td>MPG (Est.)</td>
+                            <td>35</td>
+                            <td>25</td>
+                            <td>14</td>
+                            <td>32</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Contact / Test Drive -->
+        <section id="contact">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2 class="glow-text">Ready to <br><span class="accent">Defy?</span></h2>
+                    <p>Schedule a test drive at your nearest Antigravity specialized center.</p>
+                </div>
+                <form class="contact-form" id="booking-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Model</label>
+                        <select>
+                            <option>Toyota RAV4</option>
+                            <option>Toyota Highlander</option>
+                            <option>Toyota Land Cruiser</option>
+                            <option>Corolla Cross</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="nav-cta" style="width: 100%;">Reserve Experience</button>
+                    <div id="form-msg" style="margin-top:15px; text-align:center;"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-col">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" style="width:30px;">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="5" />
+                </svg>
+                <span>TOYOTA</span>
+            </div>
+            <p style="margin-top:20px; color:var(--text-secondary);">Pushing the boundaries of automotive design and
+                physics.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Models</h4>
+            <ul>
+                <li><a href="#">RAV4</a></li>
+                <li><a href="#">Highlander</a></li>
+                <li><a href="#">Land Cruiser</a></li>
+                <li><a href="#">Corolla Cross</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Find a Dealer</a></li>
+                <li><a href="#">Service</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Use</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <a href="#hero" class="fab">↑</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
